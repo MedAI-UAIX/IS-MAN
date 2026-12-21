@@ -1,0 +1,7 @@
+<launch>
+
+  <arg name="pipeline" default="ompl" />
+
+  <include file="$(find panda_moveit_config)/launch/$(arg pipeline)_planning_pipeline.launch.xml" />
+
+</launch>

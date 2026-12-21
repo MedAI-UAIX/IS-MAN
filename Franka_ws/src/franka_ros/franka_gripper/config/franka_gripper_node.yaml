@@ -1,0 +1,5 @@
+publish_rate: 30
+default_speed: 0.1
+default_grasp_epsilon:
+  inner: 0.005
+  outer: 0.005

@@ -1,0 +1,29 @@
+joint_names:
+  - panda_joint1
+  - panda_joint2
+  - panda_joint3
+  - panda_joint4
+  - panda_joint5
+  - panda_joint6
+  - panda_joint7
+arm_id: panda
+
+joint_limit_warning_threshold: 0.1
+
+rate_limiting: true
+
+cutoff_frequency: 100
+
+internal_controller: joint_impedance
+
+realtime_config: enforce
+
+collision_config:
+  lower_torque_thresholds_acceleration: [20.0, 20.0, 18.0, 18.0, 16.0, 14.0, 12.0]
+  upper_torque_thresholds_acceleration: [20.0, 20.0, 18.0, 18.0, 16.0, 14.0, 12.0]
+  lower_torque_thresholds_nominal: [20.0, 20.0, 18.0, 18.0, 16.0, 14.0, 12.0]
+  upper_torque_thresholds_nominal: [20.0, 20.0, 18.0, 18.0, 16.0, 14.0, 12.0]
+  lower_force_thresholds_acceleration: [20.0, 20.0, 20.0, 25.0, 25.0, 25.0]
+  upper_force_thresholds_acceleration: [20.0, 20.0, 40.0, 25.0, 25.0, 25.0]
+  lower_force_thresholds_nominal: [20.0, 20.0, 20.0, 25.0, 25.0, 25.0]
+  upper_force_thresholds_nominal: [20.0, 20.0, 40.0, 25.0, 25.0, 25.0]

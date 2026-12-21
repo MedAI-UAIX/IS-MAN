@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<launch>
+  <arg name="robot_ip" default="172.16.0.3" />
+  <arg name="load_gripper" default="false" />
+
+  <node pkg="robotiq_ft_sensor" type="rq_sensor" name="rq_sensor"/>
+  <include file="$(find orbbec_camera)/launch/gemini_330_series.launch" ></include>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="camrea_broadcaster" args="0.648243 -0.038203 0.494253 0.77505 -0.628854 -0.0524905 -0.0328346 panda_link8 camera_color_optical_frame" />
+
+</launch>

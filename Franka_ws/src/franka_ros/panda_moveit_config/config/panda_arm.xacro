@@ -1,0 +1,107 @@
+<?xml version="1.0" ?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="panda">
+  <xacro:macro name="panda_arm">
+
+    <group name="panda_arm">
+      <link name="panda_link0" />
+      <link name="panda_link1" />
+      <link name="panda_link2" />
+      <link name="panda_link3" />
+      <link name="panda_link4" />
+      <link name="panda_link5" />
+      <link name="panda_link6" />
+      <link name="panda_link7" />
+      <link name="panda_link8" />
+      <joint name="panda_joint1" />
+      <joint name="panda_joint2" />
+      <joint name="panda_joint3" />
+      <joint name="panda_joint4" />
+      <joint name="panda_joint5" />
+      <joint name="panda_joint6" />
+      <joint name="panda_joint7" />
+      <joint name="panda_joint8" />
+      <chain base_link="panda_link0" tip_link="panda_link8" />
+    </group>
+
+    <group_state name="ready" group="panda_arm">
+      <joint name="panda_joint1" value="0" />
+      <joint name="panda_joint2" value="-0.785" />
+      <joint name="panda_joint3" value="0" />
+      <joint name="panda_joint4" value="-2.356" />
+      <joint name="panda_joint5" value="0" />
+      <joint name="panda_joint6" value="1.571" />
+      <joint name="panda_joint7" value="0.785" />
+    </group_state>
+
+    <group_state name="poseA" group="panda_arm">
+      <joint name="panda_joint1" value="0" />
+      <joint name="panda_joint2" value="-0.24278732" />
+      <joint name="panda_joint3" value="-0.01923691" />
+      <joint name="panda_joint4" value="-1.87651432" />
+      <joint name="panda_joint5" value="-0.00768018" />
+      <joint name="panda_joint6" value="1.574732" />
+      <joint name="panda_joint7" value="0.81318551" />
+    </group_state>
+
+    <group_state name="nippleA" group="panda_arm">
+      <joint name="panda_joint1" value="-0.054376723940555954" />
+      <joint name="panda_joint2" value="0.47107193895250726" />
+      <joint name="panda_joint3" value="0.17132412009700984" />
+      <joint name="panda_joint4" value="-2.033785129495577" />
+      <joint name="panda_joint5" value="-0.03783123728979414" />
+      <joint name="panda_joint6" value="2.4433970299296908" />
+      <joint name="panda_joint7" value="0.9516244647689571" />
+    </group_state>
+
+    <group_state name="nippleB" group="panda_arm">
+      <joint name="panda_joint1" value="-0.05075450558463732" />
+      <joint name="panda_joint2" value="0.33619116882018396" />
+      <joint name="panda_joint3" value="0.24056689982070653" />
+      <joint name="panda_joint4" value="-2.2673909218436794" />
+      <joint name="panda_joint5" value="-0.1499714077506209" />
+      <joint name="panda_joint6" value="2.6326718765970223" />
+      <joint name="panda_joint7" value="0.33089223800978584" />
+    </group_state>
+
+    <group_state name="nippleC" group="panda_arm">
+      <joint name="panda_joint1" value="-0.013777106709055475" />
+      <joint name="panda_joint2" value="0.39804385980602447" />
+      <joint name="panda_joint3" value="0.07457416601831604" />
+      <joint name="panda_joint4" value="-2.1136673020640075" />
+      <joint name="panda_joint5" value="-0.01011319098046733" />
+      <joint name="panda_joint6" value="2.4297943443565524" />
+      <joint name="panda_joint7" value="1.4367238919482461" />
+    </group_state>
+
+    <group_state name="nippleD" group="panda_arm">
+      <joint name="panda_joint1" value="0.0033272228759615727" />
+      <joint name="panda_joint2" value="0.17591706981655317" />
+      <joint name="panda_joint3" value="0.0461060038543639" />
+      <joint name="panda_joint4" value="-2.480672533383676" />
+      <joint name="panda_joint5" value="-0.005410064732307921" />
+      <joint name="panda_joint6" value="2.602337698035745" />
+      <joint name="panda_joint7" value="0.852062157835232" />
+    </group_state>
+
+    <disable_collisions link1="panda_link0" link2="panda_link1" reason="Adjacent" />
+    <disable_collisions link1="panda_link0" link2="panda_link2" reason="Never" />
+    <disable_collisions link1="panda_link0" link2="panda_link3" reason="Never" />
+    <disable_collisions link1="panda_link0" link2="panda_link4" reason="Never" />
+    <disable_collisions link1="panda_link1" link2="panda_link2" reason="Adjacent" />
+    <disable_collisions link1="panda_link1" link2="panda_link3" reason="Never" />
+    <disable_collisions link1="panda_link1" link2="panda_link4" reason="Never" />
+    <disable_collisions link1="panda_link2" link2="panda_link3" reason="Adjacent" />
+    <disable_collisions link1="panda_link2" link2="panda_link4" reason="Never" />
+    <disable_collisions link1="panda_link2" link2="panda_link6" reason="Never" />
+    <disable_collisions link1="panda_link3" link2="panda_link4" reason="Adjacent" />
+    <disable_collisions link1="panda_link3" link2="panda_link5" reason="Never" />
+    <disable_collisions link1="panda_link3" link2="panda_link6" reason="Never" />
+    <disable_collisions link1="panda_link3" link2="panda_link7" reason="Never" />
+    <disable_collisions link1="panda_link4" link2="panda_link5" reason="Adjacent" />
+    <disable_collisions link1="panda_link4" link2="panda_link6" reason="Never" />
+    <disable_collisions link1="panda_link4" link2="panda_link7" reason="Never" />
+    <disable_collisions link1="panda_link5" link2="panda_link6" reason="Adjacent" />
+    <disable_collisions link1="panda_link5" link2="panda_link7" reason="Default" />
+    <disable_collisions link1="panda_link6" link2="panda_link7" reason="Adjacent" />
+  </xacro:macro>
+</robot>

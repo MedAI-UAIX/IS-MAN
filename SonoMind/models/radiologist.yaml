@@ -1,0 +1,5 @@
+model_name_or_path: SonoMind/models/qwen3-8B-vl
+adapter_name_or_path: SonoMind/models/radiologist_adapter
+template: qwen3_vl
+infer_backend: huggingface
+trust_remote_code: true

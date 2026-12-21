@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+einops
+ultralytics
+albumentations
+numpy
+opencv-python
+Pillow
